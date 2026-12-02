@@ -1,10 +1,10 @@
 # PresetTrader
 
-A server-side mod for SPT 4.1.x: a trader that sells your own weapon builds plus ready-made headgear, armor, rig and plate presets — unlimited stock, automatic prices.
+A server-side mod for SPT 5.0.x: a trader that sells your own weapon builds plus ready-made headgear, armor, rig and plate presets — unlimited stock, automatic prices.
 
 ## Requirements
 
-- [SPT 4.1.x](https://sp-tarkov.com)
+- [SPT 5.0.x](https://sp-tarkov.com)
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) (build only)
 
 ## Install
