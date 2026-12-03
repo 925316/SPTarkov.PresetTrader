@@ -318,5 +318,114 @@
   {
     "RootTpl": "67506ca81f18589016006aa6",
     "Attachments": []
+  },
+  {
+    "RootTpl": "66b5f68de98be930d701c00e",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "5a16b9fffcdbcb0176308b34",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "66b5f6a28ca68c6461709ed8",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "5b432b965acfc47a8774094e",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "68bee28f79c8186398098e6f",
+    "Attachments": [
+      {
+        "Slot": "Helmet_top",
+        "Tpl": "68c2d8a05a62f5af2d095fe7"
+      },
+      {
+        "Slot": "Helmet_back",
+        "Tpl": "68c2de2248616dad9e081d00"
+      },
+      {
+        "Slot": "Helmet_eyes",
+        "Tpl": "68c2e040f5b74996770e140c"
+      },
+      {
+        "Slot": "Helmet_jaw",
+        "Tpl": "68c2e074f9ad4682dd0d5c1d"
+      }
+    ]
+  },
+  {
+    "RootTpl": "61bca7cda0eae612383adf57",
+    "Attachments": [
+      {
+        "Slot": "Helmet_top",
+        "Tpl": "657bbcc9a1c61ee0c3036327"
+      },
+      {
+        "Slot": "Helmet_back",
+        "Tpl": "657bbcffbbd440df880b2dd5"
+      }
+    ]
+  },
+  {
+    "RootTpl": "6759655674aa5e0825040d62",
+    "Attachments": [
+      {
+        "Slot": "Helmet_top",
+        "Tpl": "676307c004856a0b3c0dfffd"
+      },
+      {
+        "Slot": "Helmet_back",
+        "Tpl": "676307b4d9ec0af3d9001fa8"
+      }
+    ]
+  },
+  {
+    "RootTpl": "6a83392e992762b7bf08ffb8",
+    "Attachments": [
+      {
+        "Slot": "Helmet_top",
+        "Tpl": "657f9eb7e9433140ad0baf86"
+      },
+      {
+        "Slot": "Helmet_back",
+        "Tpl": "657f9ef6c6679fefb3051e1f"
+      },
+      {
+        "Slot": "mod_equipment_001",
+        "Tpl": "6a8338846a6ba231700536db"
+      }
+    ]
+  },
+  {
+    "RootTpl": "689dbded6c7e684817080c29",
+    "Attachments": [
+      {
+        "Slot": "mod_nvg",
+        "Tpl": "689b889473ebd6871805edd6"
+      }
+    ]
+  },
+  {
+    "RootTpl": "609bab8b455afd752b2e6138",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "6478641c19d732620e045e17",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "67d3ed3271c17ff82e0a5b0b",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "5d02797c86f774203f38e30a",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "5e4abc6786f77406812bd572",
+    "Attachments": []
   }
 ]

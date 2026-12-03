@@ -604,5 +604,134 @@
         "Tpl": "6572f1f7ea457732140ce879"
       }
     ]
+  },
+  {
+    "RootTpl": "69d3708c8d8009073d0a9df4",
+    "Attachments": [
+      {
+        "Slot": "Soft_armor_front",
+        "Tpl": "69d417691b47755f0f0aa678"
+      },
+      {
+        "Slot": "Soft_armor_back",
+        "Tpl": "69d416249db8f66e870a8a65"
+      },
+      {
+        "Slot": "Soft_armor_left",
+        "Tpl": "69d42a54fe02b60eed07a3cb"
+      },
+      {
+        "Slot": "soft_armor_right",
+        "Tpl": "69d429f7944e2afebd028bf8"
+      },
+      {
+        "Slot": "Collar",
+        "Tpl": "69d4299657b9d0b39908cf8d"
+      }
+    ]
+  },
+  {
+    "RootTpl": "68948ad72c87773b9f06d73f",
+    "Attachments": [
+      {
+        "Slot": "Soft_armor_front",
+        "Tpl": "68a47a76a920fa363a050bee"
+      },
+      {
+        "Slot": "Soft_armor_back",
+        "Tpl": "68a47a92c3f53a3898071382"
+      },
+      {
+        "Slot": "Soft_armor_left",
+        "Tpl": "68a47aae69e409f9e4094b65"
+      },
+      {
+        "Slot": "soft_armor_right",
+        "Tpl": "68a47acfa920fa363a050c1a"
+      },
+      {
+        "Slot": "Collar",
+        "Tpl": "68a47ae8f9d424639c088230"
+      }
+    ]
+  },
+  {
+    "RootTpl": "68948a95d8f2b85fb705e2a6",
+    "Attachments": [
+      {
+        "Slot": "Soft_armor_front",
+        "Tpl": "68a47a76a920fa363a050bee"
+      },
+      {
+        "Slot": "Soft_armor_back",
+        "Tpl": "68a47a92c3f53a3898071382"
+      },
+      {
+        "Slot": "Soft_armor_left",
+        "Tpl": "68a47aae69e409f9e4094b65"
+      },
+      {
+        "Slot": "soft_armor_right",
+        "Tpl": "68a47acfa920fa363a050c1a"
+      },
+      {
+        "Slot": "Collar",
+        "Tpl": "68a47ae8f9d424639c088230"
+      }
+    ]
+  },
+  {
+    "RootTpl": "5ab8dced86f774646209ec87",
+    "Attachments": [
+      {
+        "Slot": "Soft_armor_front",
+        "Tpl": "6570f6e774d84423df065f21"
+      },
+      {
+        "Slot": "Soft_armor_back",
+        "Tpl": "6570f71dd67d0309980a7af8"
+      },
+      {
+        "Slot": "Soft_armor_left",
+        "Tpl": "6570f74774d84423df065f25"
+      },
+      {
+        "Slot": "soft_armor_right",
+        "Tpl": "6570f79c4c65ab77a6015121"
+      }
+    ]
+  },
+  {
+    "RootTpl": "6a7d896ea38adecfcb0c6cbd",
+    "Attachments": [
+      {
+        "Slot": "Soft_armor_front",
+        "Tpl": "6a84a6dc035530201205a80c"
+      },
+      {
+        "Slot": "Soft_armor_back",
+        "Tpl": "6a84a6e460e6219f160d088d"
+      },
+      {
+        "Slot": "Soft_armor_left",
+        "Tpl": "6a84a6d01636d7c08d0a594e"
+      },
+      {
+        "Slot": "soft_armor_right",
+        "Tpl": "6a84a6a1035530201205a807"
+      }
+    ]
+  },
+  {
+    "RootTpl": "656fae5f7c2d57afe200c0d7",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "656fa8d700d62bcd2e024084",
+    "Attachments": []
+  },
+  {
+    "RootTpl": "64afc71497cf3a403c01ff38",
+    "Attachments": []
   }
 ]
